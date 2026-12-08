@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128" role="img" aria-label="PulseLedger Logo">
+  <rect x="8" y="8" width="112" height="112" rx="28" fill="#1B365D"/>
+  <rect x="26" y="34" width="76" height="60" rx="14" fill="#FFFFFF"/>
+  <rect x="26" y="44" width="76" height="12" fill="#E2E8F0"/>
+  <rect x="74" y="64" width="28" height="16" rx="8" fill="#1B365D"/>
+  <circle cx="82" cy="72" r="3.5" fill="#10B981"/>
+  <path d="M36 74 L46 66 L54 71 L66 59" fill="none" stroke="#0F766E" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

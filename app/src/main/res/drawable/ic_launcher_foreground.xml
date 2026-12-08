@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Wallet / Ledger card inside safe zone (26..82) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M31,34h46c3.87,0 7,3.13 7,7v26c0,3.87 -3.13,7 -7,7H31c-3.87,0 -7,-3.13 -7,-7V41c0,-3.87 3.13,-7 7,-7z" />
+    <!-- Top ledger band -->
+    <path
+        android:fillColor="#DCE4F0"
+        android:pathData="M24,42h60v8H24z" />
+    <!-- Wallet clasp -->
+    <path
+        android:fillColor="#1B365D"
+        android:pathData="M65,55h19v11H65c-3.04,0 -5.5,-2.46 -5.5,-5.5S61.96,55 65,55z" />
+    <path
+        android:fillColor="#10B981"
+        android:pathData="M65.5,60.5m-2.3,0a2.3,2.3 0,1 1,4.6 0a2.3,2.3 0,1 1,-4.6 0" />
+    <!-- Steady upward pulse line -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M33,64l7,-6l5.5,3.5l8.5,-9"
+        android:strokeColor="#0F766E"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+</vector>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg_canvas">#F4F6FA</color>
+    <color name="surface_card">#FFFFFF</color>
+    <color name="surface_elevated">#EDF1F7</color>
+    <color name="card_stroke">#E1E7F0</color>
+
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#475569</color>
+    <color name="text_tertiary">#64748B</color>
+    <color name="text_on_brand">#FFFFFF</color>
+
+    <color name="brand_primary">#1D4ED8</color>
+    <color name="brand_primary_soft">#E0EAFF</color>
+    <color name="brand_teal">#0D9488</color>
+    <color name="brand_teal_soft">#CCFBF1</color>
+
+    <color name="hero_text_primary">#FFFFFF</color>
+    <color name="hero_text_secondary">#CBD5E1</color>
+    <color name="hero_pill_bg">#22FFFFFF</color>
+    <color name="hero_cell_bg">#14FFFFFF</color>
+    <color name="hero_divider">#26FFFFFF</color>
+    <color name="hero_track">#2EFFFFFF</color>
+    <color name="hero_gain">#6EE7B7</color>
+    <color name="hero_loss">#FDA4AF</color>
+    <color name="hero_invest">#A5B4FC</color>
+    <color name="hero_friends">#FDE68A</color>
+
+    <color name="gain_color">#15803D</color>
+    <color name="gain_soft">#DCFCE7</color>
+    <color name="loss_color">#DC2626</color>
+    <color name="loss_soft">#FEE2E2</color>
+
+    <color name="invest_color">#4338CA</color>
+    <color name="invest_soft">#E0E7FF</color>
+    <color name="friends_color">#B45309</color>
+    <color name="friends_soft">#FEF3C7</color>
+    <color name="warning_color">#D97706</color>
+    <color name="warning_soft">#FEF3C7</color>
+
+    <color name="cat_groceries">#15803D</color>
+    <color name="cat_food">#EA580C</color>
+    <color name="cat_transport">#0284C7</color>
+    <color name="cat_bills">#4338CA</color>
+    <color name="cat_shopping">#DB2777</color>
+    <color name="cat_health">#0D9488</color>
+    <color name="cat_entertainment">#7C3AED</color>
+    <color name="cat_investment">#2563EB</color>
+    <color name="cat_friends">#D97706</color>
+    <color name="cat_other">#64748B</color>
+</resources>
